@@ -3,7 +3,7 @@ Multiprocessing with image processing
 
 
 Instructions:
-1 Install Pillow if needed: pip install pillow
+1 Install Pillow: pip install pillow
 2 This script should apply a heavy blur filter to the images
 3 Complete and run the script and measure execution time.
 

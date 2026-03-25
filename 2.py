@@ -4,7 +4,7 @@ Multiprocessing for CPU-bound tasks
 
 Instructions:
 1 This is the SAME workload as the previous exercise, but using multiprocessing.
-2 Run the script and compare execution time with Exercise 2.
+2 Run the script and compare execution time with the previous exercise.
 3 Try increasing the number of processes
 
 """
